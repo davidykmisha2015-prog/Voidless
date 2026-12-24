@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "voidless",
+  "version": "${version}",
+  "name": "voidless",
+  "description": "Minimalist iOS 18 styled PvE convenience client for Minecraft.",
+  "authors": [
+    "voidless"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/voidless/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.voidless.VoidlessClient"
+    ]
+  },
+  "mixins": [
+    "voidless.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
