@@ -3,9 +3,9 @@
 A minecraft-client builded for me and maybe for you
 
 ## Feature
-> IOS 18-Style
+**IOS 18-Style**
 
-> Specialised feature like:BindTemplate, Marks etc...
+**Specialised feature like:BindTemplate, Marks etc...**
 
 ## How to Download?
 1: Go to **release** on github
